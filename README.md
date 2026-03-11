@@ -8,7 +8,7 @@
 
 ## 免责声明
 
-本项目是一个独立的 Synology Chat 适配器开发版本，从 OpenAkita 项目中提取和重构。本项目仅用于学习交流和技术研究。
+本项目是一个独立的 Synology Chat 适配器开发版本，自用 OpenAkita 项目中提取和重构。本项目仅用于学习交流和技术研究。
 
 **使用本项目的风险由用户自行承担**。作者不对因使用本项目而导致的任何直接或间接损失负责。在使用本项目之前，请确保：
 1. 遵守 Synology Chat 的服务条款和使用规范
@@ -99,7 +99,7 @@ python test_synology_send.py
 
 ## 开发说明
 
-这是一个独立开发版本，从 OpenAkita 项目中提取的 Synology Chat 适配器模块。
+这是一个独立开发版本，从 自用OpenAkita 项目中提取的 Synology Chat 适配器模块。
 
 核心文件：
 - `synology_chat.py` - 适配器实现，包含 Flask 路由和消息处理逻辑
@@ -134,7 +134,7 @@ SOFTWARE.
 
 ---
 
-本项目部分代码参考或提取自 [OpenAkita](https://github.com/openakita/openakita) 项目，遵循 MIT 许可证开源。
+本项目部分代码自用适配 [OpenAkita](https://github.com/openakita/openakita) 项目，遵循 MIT 许可证开源。
 
 ## 贡献
 
