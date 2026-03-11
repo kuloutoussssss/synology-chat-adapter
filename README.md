@@ -1,4 +1,26 @@
-# Synology Chat Adapter - 独立开发版本
+# Synology Chat Adapter
+
+> ⚠️ **重要提示**
+> - 本项目仅用于学习和研究目的
+> - 使用前请确保遵守相关法律法规和平台服务条款
+> - 请勿用于任何商业用途或非法用途
+> - 作者不对使用本项目产生的任何后果负责
+
+## 免责声明
+
+本项目是一个独立的 Synology Chat 适配器开发版本，从 OpenAkita 项目中提取和重构。本项目仅用于学习交流和技术研究。
+
+**使用本项目的风险由用户自行承担**。作者不对因使用本项目而导致的任何直接或间接损失负责。在使用本项目之前，请确保：
+1. 遵守 Synology Chat 的服务条款和使用规范
+2. 保护好敏感信息（如 Token、API 密钥等），不要上传到公开仓库
+3. 在生产环境使用前进行充分的安全审查
+
+## 安全注意事项
+
+⚠️ **敏感信息处理**：
+- `.env` 文件包含敏感配置，已添加到 `.gitignore`，不会被提交到 Git
+- 上传代码前请确保已删除所有真实的 Token、URL、密钥等敏感信息
+- 推荐使用环境变量或密钥管理服务管理敏感配置
 
 ## 项目结构
 ```
@@ -23,6 +45,9 @@ pip install -r requirements.txt
 
 ### 2. 配置环境变量
 创建 `.env` 文件，配置 Synology Chat 信息：
+
+> ⚠️ **安全提示**：请勿将包含真实 Token 或 URL 的 `.env` 文件提交到 Git 或公开仓库
+
 ```bash
 SYNOLOGY_INCOMING_URL=https://your-nas-url/webhook
 SYNOLOGY_OUTGOING_TOKEN=your-token
@@ -85,4 +110,36 @@ python test_synology_send.py
 
 ## 许可证
 
-MIT License（继承自 OpenAkita 项目）
+MIT License
+
+Copyright (c) 2026 Synology Chat Adapter Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+本项目部分代码参考或提取自 [OpenAkita](https://github.com/openakita/openakita) 项目，遵循 MIT 许可证开源。
+
+## 贡献
+
+欢迎提交 Issue 和 Pull Request！
+
+## 联系方式
+
+如有问题或建议，请通过 GitHub Issues 联系。

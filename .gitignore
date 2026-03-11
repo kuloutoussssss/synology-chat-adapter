@@ -33,9 +33,13 @@ env/
 *.swo
 *~
 
-# Environment Variables
+# Environment Variables - 敏感配置，请勿提交
 .env
 .env.local
+*.key
+*.pem
+secrets/
+credentials/
 
 # Logs
 *.log
